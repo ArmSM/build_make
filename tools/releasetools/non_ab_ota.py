@@ -221,6 +221,35 @@ else if get_stage("%(bcb_dev)s") == "3/3" then
   # Dump fingerprints
   script.Print("Target: {}".format(target_info.fingerprint))
 
+  # Build info
+  script.Print("×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×");
+  script.Print("                                                       ");
+  script.Print("     dMMMMMMMMb  aaMMMb  aaMMMMP dMMMMb  dMP dMP ddMMMb");
+  script.Print("    dMP dMP dMP dMP dMP dMP     dMP dMP dMP dMP dMP  VP");
+  script.Print("   dMP dMP dMP dMMMMMP dMP MMP dMP dMP dMP dMP  VMMMb  ");
+  script.Print("  dMP dMP dMP dMP dMP dMP dMP dMP dMP dMP aMP dP  dMP  ");
+  script.Print(" dMP dMP dMP dMP dMP  VMMMP  dMP dMP  VMMMP   VMMMP    ");
+  script.Print("                                                       ");
+  script.Print("                        BY ReveRTX                     ");
+  script.Print("            THANKS FOR TESTING BETA-BUILD - 1.0        ");
+  script.Print("                                                       ");
+  script.Print("×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×");
+  androidver = target_info.GetBuildProp("ro.build.version.release")
+  buildidn = target_info.GetBuildProp("ro.build.id")
+  buildday = target_info.GetBuildProp("ro.build.date")
+  securep = target_info.GetBuildProp("ro.build.version.security_patch")
+  device = target_info.GetBuildProp("ro.product.name")
+  manufacturer = target_info.GetBuildProp("ro.product.manufacturer")
+  script.Print("×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=");
+  script.Print(" Android version  : %s"%(androidver));
+  script.Print(" Security patch   : %s"%(securep));
+  script.Print(" Build date       : %s"%(buildday));
+  script.Print("×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=");
+  script.Print(" Device           : %s"%(device));
+  script.Print(" Manufacturer     : %s"%(manufacturer));
+  script.Print("×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=×=");
+  script.Print("                                                      ");
+
   device_specific.FullOTA_InstallBegin()
 
   CopyInstallTools(output_zip)
